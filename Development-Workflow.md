@@ -29,7 +29,9 @@ In order to update your local code when other developers make changes, you'll ne
 git remote add upstream https://github.com/PlayersCommittee/gemp-swccg.git
 ```
 
-You can then update your local code with the following command:
+## Pulling updates from the team
+
+With the `upstream` remote configured, you can update your local code with the following command:
 ```
 git pull --rebase upstream master
 ```
@@ -40,7 +42,7 @@ git push
 ```
 
 
-## Pull requests
+## Submitting changes via Pull Request
 
 It generally works best to create feature branches for each task you're working on. When your work is complete, create a [pull request](https://help.github.com/articles/about-pull-requests/) for review by the rest of the team.
 
