@@ -1,3 +1,9 @@
+IntelliJ is an IDE for Java development. You can import the `gemp-swccg` project, and it will help with code completion, compiling, etc.
+
+## Importing the project
+
+---todo---
+
 ## Setup IntelliJ to build artifacts (web.jar & web.zip):
 
 With the `gemp-swccg` project open in IntelliJ:
