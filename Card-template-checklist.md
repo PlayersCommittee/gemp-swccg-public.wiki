@@ -22,6 +22,7 @@ TODO:
 * Power
 * Ability
 * Forfeit
+* Card immunity (e.g. Immune to Alter)
 * addIcons
   - Pilot
   - Warrior
