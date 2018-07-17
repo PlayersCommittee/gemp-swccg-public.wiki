@@ -10,10 +10,9 @@
 TODO:
 * File, class, and constructer named after card number (e.g. Card209_022)
 * Set image in \gemp-swccg\gemp-swccg-async\src\main\web\js\gemp-016\jCards.js
-* Inherit from parent Abstract (e.g. extends AbstractRebel)
+* Card Type -- Inherit from parent Abstract (e.g. extends AbstractRebel)
 * Side of force
 * PlayCardZoneOption
-* Card Type
 * Card Subtype
 * Title
 * Uniqueness
