@@ -34,6 +34,7 @@ TODO:
 * addKeywords (e.g. rogue squadron, scout, spy, female)
 * Virtual suffix (e.g. does card title have a "(V)")
 * setGameText
+* Gametext Action Ids
 * Gametext function 1
 * Gametext function 2
 * etc.
