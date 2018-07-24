@@ -28,7 +28,7 @@ The IntelliJ debugger can be configured to automatically connect to the java pro
 6. Click "OK" to save:
 [[https://s3.amazonaws.com/swccg-adamanthil/intellij-remote-debugging.png]]
 
-### Debugging
+### Running in debug mode
 1. Run GEMP normally (using `./run-gemp.sh` on the VM)
 2. In IntelliJ, with your "GEMP Vagrant" configuration selected, click the bug icon in the upper right:
 
