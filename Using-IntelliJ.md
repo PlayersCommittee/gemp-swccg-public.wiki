@@ -24,7 +24,7 @@ The IntelliJ debugger can be configured to automatically connect to the java pro
 2. Click the "+" in the upper left
 3. Select the "Remote" option in the left-most pane
 4. Choose a name (e.g. "GEMP Vagrant")
-5. Change the "Host" to the VM IP `192.168.50.94`. For all other values the defaults should be fine.
+5. Change the "Host" to the VM IP: `192.168.50.94`. For all other values the defaults should be fine.
 6. Click "OK" to save:
 [[https://s3.amazonaws.com/swccg-adamanthil/intellij-remote-debugging.png]]
 
