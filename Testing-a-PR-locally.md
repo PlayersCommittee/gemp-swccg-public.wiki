@@ -12,7 +12,7 @@
 
 `git fetch upstream pull/40/head:testingPR40`
 
-This will create a new branch locally called "testingPR40" and will contain the changes from the PR.
+This will create a new local branch called "testingPR40" and will contain the changes from the PR.
 
 ### Switch to the new branch using:
 
