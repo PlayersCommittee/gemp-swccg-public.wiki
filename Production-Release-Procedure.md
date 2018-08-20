@@ -60,8 +60,12 @@ ps aux | grep "sudo java"
 ```
 sudo kill [process id]
 ```
-11. Launch the java server process with the following command:
+11. Move to the "currentWebJar" folder
+```
+cd currentWebJar
+```
+12. Launch the java server process with the following command:
 ```
 sudo java -Xmx4g -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 -Dlog4j.debug -Dlog4j.configuration=test-log4j.xml -cp web.jar com.gempukku.swccgo.async.SwccgoAsyncServer >>gemp-swccg_output.txt 2>&1 &
 ```
-12. If everything looks good, put the server in "Startup" mode via the GEMP admin page (gemp-swccg/admin.html) to allow games to be started.
+13. If everything looks good, put the server in "Startup" mode via the GEMP admin page (gemp-swccg/admin.html) to allow games to be started.
