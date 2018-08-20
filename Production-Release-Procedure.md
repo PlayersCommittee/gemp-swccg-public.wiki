@@ -41,12 +41,25 @@ You can exit the mysql console by typing `exit` and hitting enter.
 2. Create a new release branch based on upstream master (e.g. `release_set09_batch04`) to mark the code state at release.
 3. Push this new branch to the upstream remote.
 4. Build the code. This should create new `web.jar` and `web.zip` files in the `gemp-swccg-async/target/` directory.
-5. Transfer these files to the server via [scp](https://en.wikipedia.org/wiki/Secure_copy). e.g. `scp gemp-swccg-async/target/web.* gemp:~/currentWebJar/` (Note, if this release does not contain frontend changes such as new javascript you can skip the web.zip)
-6. Unzip the frontend assets from the `web.zip` file (if needed): `sudo unzip -o currentWebJar/web.zip -d /env/gemp-swccg/web/`
-7. Put the server in shutdown mode. Visit gemp-swccg/admin.html on the GEMP server when logged in as an admin and click "shutdown"
-8. Identify the running java server process. The following command should give you the process ID (it will be the 2nd column of the first row): `ps aux | grep "sudo java"`
+5. Transfer these files to the server via [scp](https://en.wikipedia.org/wiki/Secure_copy). (Note, if this release does not contain frontend changes such as new javascript you can skip the web.zip) e.g.
+```
+scp gemp-swccg-async/target/web.* gemp:~/currentWebJar/
+```
+
+6. Unzip the frontend assets from the `web.zip` file (if needed):
+```
+sudo unzip -o currentWebJar/web.zip -d /env/gemp-swccg/web/
+```
+7. Put the server in shutdown mode. Visit gemp-swccg/admin.html on the GEMP server when logged in as an admin and click "Shutdown"
+8. Identify the running java server process. The following command should give you the process ID (it will be the 2nd column of the first row):
+```
+ps aux | grep "sudo java"
+```
 9. Ensure there are no playing tables. You must kill the server, so any running games will be lost.
-10. Kill the java server process (using the process id from above): `sudo kill [process id]`
+10. Kill the java server process (using the process id from above):
+```
+sudo kill [process id]
+```
 11. Launch the java server process with the following command:
 ```
 sudo java -Xmx4g -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 -Dlog4j.debug -Dlog4j.configuration=test-log4j.xml -cp web.jar com.gempukku.swccgo.async.SwccgoAsyncServer >>gemp-swccg_output.txt 2>&1 &
