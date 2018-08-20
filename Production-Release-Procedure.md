@@ -1,0 +1,54 @@
+# Accessing the Server
+
+Releasing code on the production GEMP server requires SSH access. Provided you have the server private key file for ec2 (e.g. `gemp-swccg.pem`), you can log in via SSH with the following username/host:
+
+* HostName: `18.188.192.144`
+* User: `ec2-user`
+
+You may want to create a custom config entry in your `~/.ssh/config`. For example, if you have the private key in your `~/.ssh` directory, add the following to that file:
+```
+Host gemp
+    HostName 18.188.192.144
+    User ec2-user
+    IdentityFile ~/.ssh/gemp-swccg.pem
+```
+
+This allows you to log into the production server with the simple command: `ssh gemp`
+
+# Accessing the database
+
+In order to run a GEMP release you must have admin access on the server to enable startup and shutdown modes. You can give any user admin access through the mysql database console by appending an "a" to their `player.type`.
+
+Once logged into the server, you can access the GEMP database with the following command:
+```
+mysql -u gemp-lotr -p gemp-swccg
+```
+
+At the password prompt enter: `gemp-lotr`
+
+(Note: BE VERY CAREFUL. This is the PRODUCTION data and wrong commands could permanently destroy accounts, player's decks, etc)
+
+Use the following command to grant GEMP admin access (updating the USERNAME):
+```
+UPDATE player SET type = CONCAT('a', type) WHERE name = 'USERNAME';
+```
+
+You can exit the mysql console by typing `exit` and hitting enter.
+
+# Performing a GEMP Release
+
+1. Make sure your local code is completely up to date from the upstream `master` branch and you do not have any local changes.
+2. Create a new release branch based on upstream master (e.g. `release_set09_batch04`) to mark the code state at release.
+3. Push this new branch to the upstream remote.
+4. Build the code. This should create new `web.jar` and `web.zip` files in the `gemp-swccg-async/target/` directory.
+5. Transfer these files to the server via [scp](https://en.wikipedia.org/wiki/Secure_copy). e.g. `scp gemp-swccg-async/target/web.* gemp:~/currentWebJar/` (Note, if this release does not contain frontend changes such as new javascript you can skip the web.zip)
+6. Unzip the frontend assets from the `web.zip` file (if needed): `sudo unzip -o currentWebJar/web.zip -d /env/gemp-swccg/web/`
+7. Put the server in shutdown mode. Visit gemp-swccg/admin.html on the GEMP server when logged in as an admin and click "shutdown"
+8. Identify the running java server process. The following command should give you the process ID (it will be the 2nd column of the first row): `ps aux | grep "sudo java"`
+9. Ensure there are no playing tables. You must kill the server, so any running games will be lost.
+10. Kill the java server process (using the process id from above): `sudo kill [process id]`
+11. Launch the java server process with the following command:
+```
+sudo java -Xmx4g -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 -Dlog4j.debug -Dlog4j.configuration=test-log4j.xml -cp web.jar com.gempukku.swccgo.async.SwccgoAsyncServer >>gemp-swccg_output.txt 2>&1 &
+```
+12. If everything looks good, put the server in "Startup" mode via the GEMP admin page (gemp-swccg/admin.html) to allow games to be started.
