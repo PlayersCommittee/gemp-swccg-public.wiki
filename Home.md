@@ -5,3 +5,4 @@ Welcome to the gemp-swccg development!
 * [[Card template/checklist]]
 * [[Testing-a-PR-locally]]
 * [[Using-the-IntelliJ-Debugger]]
+* [[Dev-Tips-and-Tricks]]
