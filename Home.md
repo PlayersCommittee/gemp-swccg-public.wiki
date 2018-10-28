@@ -6,3 +6,4 @@ Welcome to the gemp-swccg development!
 * [[Testing a PR locally]]
 * [[Using the IntelliJ Debugger]]
 * [[Dev Tips and Tricks]]
+* [[https://github.com/PlayersCommittee/gemp-swccg/wiki/Production-Release-Procedure]]
