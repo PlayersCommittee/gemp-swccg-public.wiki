@@ -69,3 +69,6 @@ cd currentWebJar
 sudo java -Xmx4g -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 -Dlog4j.debug -Dlog4j.configuration=test-log4j.xml -cp web.jar com.gempukku.swccgo.async.SwccgoAsyncServer >>gemp-swccg_output.txt 2>&1 &
 ```
 13. If everything looks good, put the server in "Startup" mode via the GEMP admin page (gemp-swccg/admin.html) to allow games to be started.
+
+14. Update the ChangeLog on the forums to include all of the changes since the last release. Link is below:
+https://www.starwarsccg.org/forums/viewtopic.php?f=964&t=70203&p=1209885#p1209885
