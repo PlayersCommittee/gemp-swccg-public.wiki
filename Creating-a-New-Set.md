@@ -6,6 +6,9 @@
 * CardCounts.java  (number of cards in the set)
 * ExpansionSet.java
 * Icon.java
+* swccgFormats.json
 
+See and example PR below (Note: it's missing the setXXX-rarity.txt and swccgFormats.json):
+https://github.com/PlayersCommittee/gemp-swccg/pull/88 
 
 
