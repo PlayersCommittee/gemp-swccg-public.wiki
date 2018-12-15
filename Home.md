@@ -8,3 +8,4 @@ Welcome to the gemp-swccg development!
 * [[Dev Tips and Tricks]]
 * [[Configuring a new Virtual Set in Gemp codebase]]
 * [Production Release Process](https://github.com/PlayersCommittee/gemp-swccg/wiki/Production-Release-Procedure)
+* [Creating A New Set] (https://github.com/PlayersCommittee/gemp-swccg/wiki/Creating-a-New-Set)
