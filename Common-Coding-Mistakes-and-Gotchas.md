@@ -10,3 +10,4 @@
 
 * If you use "Reload Changes" inside IntelliJ and you change something in the code, make sure that the list of actions that the cards return is re-evaluated.  For example, if you change something in the "getGameTextWhileActiveInPlayModifiers" section, it will not automatically update if the card is already in-play.
 
+* Make sure to restart the GEMP server every time you update your code. Otherwise, the changes won't show up.
