@@ -1,4 +1,4 @@
-# Below are a list of common mistakes and "gotcha's":
+# Below are a list of common coding mistakes and Gotcha's:
 
 * All "Once per phase/turn/game" actions MUST include the GameTextActionId in the Action.  If you don't include the GameTextActionId, that action will NOT be enforced properly to the timeframe. The action will likely light up as a "possible" action, but the action will likely abort mid-action.
 
