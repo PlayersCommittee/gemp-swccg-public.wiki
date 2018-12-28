@@ -1,0 +1,12 @@
+# Below are a list of common mistakes and "gotcha's":
+
+* All "Once per phase/turn/game" actions MUST include the GameTextActionId in the Action.  If you don't include the GameTextActionId, that action will NOT be enforced properly to the timeframe. The action will likely light up as a "possible" action, but the action will likely abort mid-action.
+
+* Make sure to include both the "Set Icon" of Virtual Card AND the Set Icon of the underlying card (if it's visible).  The set icon of the original card is often overlooked because it's not on the half-slip printouts
+
+* Cards with "getGameTextWhileActiveInPlayModifiers" only executed/built when the card hits the table. Therefore, you can't have any conditionals inside the code. You need to add everything in the "modifiers" list and if anything is conditional, then you need to use a "Conditional" inside your modifier.
+
+* Gametext on Locations has a "light" and "dark" side. Make sure you are using the proper Filter.your() and Filter.opponent() respective of that side of the force.
+
+* If you use "Reload Changes" inside IntelliJ and you change something in the code, make sure that the list of actions that the cards return is re-evaluated.  For example, if you change something in the "getGameTextWhileActiveInPlayModifiers" section, it will not automatically update if the card is already in-play.
+
