@@ -2,6 +2,8 @@
 
 * All "Once per phase/turn/game" actions MUST include the GameTextActionId in the Action.  If you don't include the GameTextActionId, that action will NOT be enforced properly to the timeframe. The action will likely light up as a "possible" action, but the action will likely abort mid-action.
 
+* When checking "GameConditions.isOncePerTurn(...)" make sure to include the playerId. If you do NOT include the playerId, then your card will light up when it should not (and will automatically cancel when the user tries to use it)
+
 * If a card has multiple "Actions", make sure each action get it's own GameTextActionId.  
 
 * It's OK to re-use the default GameTextActionId.OTHER_CARD_ACTION_X definitions. However, make sure that if you have 2 different actions on a card, that those actions use different action ids! Otherwise, GEMP will think it's something you already performed that phase/turn.
