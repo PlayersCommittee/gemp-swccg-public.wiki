@@ -8,6 +8,8 @@
 
 * Make sure to include both the "Set Icon" of Virtual Card AND the Set Icon of the underlying card (if it's visible).  The set icon of the original card is often overlooked because it's not on the half-slip printouts
 
+* If a virtual card has the same NAME as an existing card, make sure to set "setVirtualSuffix(true)" on the card. Otherwise, the card will show up as non-V in the chat-log, and, more importantly: all deck lists (which could cause problems at a tournament if it is your official decklist).
+
 * Cards with "getGameTextWhileActiveInPlayModifiers" only executed/built when the card hits the table. Therefore, you can't have any conditionals inside the code. You need to add everything in the "modifiers" list and if anything is conditional, then you need to use a "Conditional" inside your modifier.
 
 * Gametext on Locations has a "light" and "dark" side. Make sure you are using the proper Filter.your() and Filter.opponent() respective of that side of the force.
