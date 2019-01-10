@@ -12,7 +12,7 @@ See and example PR below (Note: it's missing the setXXX-rarity.txt and swccgForm
 https://github.com/PlayersCommittee/gemp-swccg/pull/88 
 
 
-#jCards.js + Images
+# jCards.js + Images
 
 There's a 2000 card list in the middle of the file that you'll add the images to.
 
