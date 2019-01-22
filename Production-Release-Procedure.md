@@ -38,8 +38,8 @@ You can exit the mysql console by typing `exit` and hitting enter.
 # Performing a GEMP Release
 
 1. Make sure your local code is completely up to date from the upstream `master` branch and you do not have any local changes.
-2. Create a new release branch based on upstream master (e.g. `release_set09_batch04`) to mark the code state at release.
-3. Push this new branch to the upstream remote.
+2. Tag the current commit on the `master` branch to mark the code state at release with the date and optional title (Use the format bYYYYMMDD-title): e.g. `git tag -a b20190109-set10-batch01` Add release notes to the description.
+3. Push this new tag to the upstream remote (e.g. `git push upstream b20190109-set10-batch01`). Release history is visible in GitHub here: https://github.com/PlayersCommittee/gemp-swccg/releases
 4. Build the code. This should create new `web.jar` and `web.zip` files in the `gemp-swccg-async/target/` directory.
 5. Transfer these files to the server via [scp](https://en.wikipedia.org/wiki/Secure_copy). (Note, if this release does not contain frontend changes such as new javascript you can skip the web.zip) e.g.
 ```
