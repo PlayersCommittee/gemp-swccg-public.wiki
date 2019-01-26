@@ -10,3 +10,4 @@ Welcome to the gemp-swccg development!
 * [Production Release Process](https://github.com/PlayersCommittee/gemp-swccg/wiki/Production-Release-Procedure)
 * [Creating A New Set In GEMP](https://github.com/PlayersCommittee/gemp-swccg/wiki/Creating-a-New-Set-in-GEMP)
 * [[Common Coding Mistakes and Gotchas]]
+* [GIT Cheatsheet](https://github.com/PlayersCommittee/gemp-swccg/wiki/GIT-Cheatsheet)
