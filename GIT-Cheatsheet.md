@@ -28,3 +28,8 @@ git checkout -b mynamefortheirbranch theirusername/theirbranch
 IMPORTANT: ONLY DO THIS IF YOU HAVEN"T PUSHED YOUR CHANGES TO A REPO!!! Otherwise it'll cause all sorts of problems
 git rebase -i HEAD~3
 
+
+### Recommended GIT GUI's
+* For Mac:  Sourcetree
+* For Windows: ???
+* For Linux: ???
