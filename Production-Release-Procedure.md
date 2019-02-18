@@ -41,24 +41,25 @@ You can exit the mysql console by typing `exit` and hitting enter.
 2. Tag the current commit on the `master` branch to mark the code state at release with the date and optional title (Use the format bYYYYMMDD-title): e.g. `git tag -a b20190109-set10-batch01` Add release notes to the description.
 3. Push this new tag to the upstream remote (e.g. `git push upstream b20190109-set10-batch01`). Release history is visible in GitHub here: https://github.com/PlayersCommittee/gemp-swccg/releases
 4. Build the code. This should create new `web.jar` and `web.zip` files in the `gemp-swccg-async/target/` directory.
-5. Transfer these files to the server via [scp](https://en.wikipedia.org/wiki/Secure_copy). (Note, if this release does not contain frontend changes such as new javascript you can skip the web.zip) e.g.
-```
-scp gemp-swccg-async/target/web.* gemp:~/currentWebJar/
-```
-
-6. Unzip the frontend assets from the `web.zip` file (if needed):
-```
-sudo unzip -o currentWebJar/web.zip -d /env/gemp-swccg/web/
-```
-7. Put the server in shutdown mode. Visit gemp-swccg/admin.html on the GEMP server when logged in as an admin and click "Shutdown"
-8. Identify the running java server process. The following command should give you the process ID (it will be the 2nd column of the first row):
+5. Put the server in shutdown mode. Visit gemp-swccg/admin.html on the GEMP server when logged in as an admin and click "Shutdown"
+6. Identify the running java server process. The following command should give you the process ID (it will be the 2nd column of the first row):
 ```
 ps aux | grep "sudo java"
 ```
-9. Ensure there are no playing tables. You must kill the server, so any running games will be lost.
-10. Kill the java server process (using the process id from above):
+7. Ensure there are no playing tables. You must kill the server, so any running games will be lost.
+8. Kill the java server process (using the process id from above):
 ```
 sudo kill [process id]
+```
+9. Transfer these files to the server via [scp](https://en.wikipedia.org/wiki/Secure_copy). (Note, if this release does not contain frontend changes such as new javascript you can skip the web.zip) e.g.
+```
+scp gemp-swccg-async/target/web.* gemp:~/currentWebJar/
+```
+**Important**:  Do not transfer these files until the server is shut down! We had a release once where hot-swapping the .jar file actually caused games to die if they used java classes which weren't in-memory.
+
+10. Unzip the frontend assets from the `web.zip` file (if needed):
+```
+sudo unzip -o currentWebJar/web.zip -d /env/gemp-swccg/web/
 ```
 11. Move to the "currentWebJar" folder
 ```
