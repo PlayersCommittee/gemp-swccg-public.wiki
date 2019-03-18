@@ -46,7 +46,7 @@ You can exit the mysql console by typing `exit` and hitting enter.
 ```
 ps aux | grep "sudo java"
 ```
-7. Ensure there are no playing tables. You must kill the server, so any running games will be lost.
+7. **Ensure there are no playing tables. You must kill the server, so any running games will be lost.**
 8. Kill the java server process (using the process id from above):
 ```
 sudo kill [process id]
