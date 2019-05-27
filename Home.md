@@ -12,9 +12,9 @@ Welcome to the gemp-swccg development!
 * [[Common Coding Mistakes and Gotchas]]
 * [GIT Cheatsheet](https://github.com/PlayersCommittee/gemp-swccg/wiki/GIT-Cheatsheet)
 
-SSL Cert renewal:
--Log into the production server via SSH
--run this:
-service nginx stop
-certbot-auto renew
+SSL Cert renewal:<br />
+-Log into the production server via SSH<br />
+-run this<br />
+service nginx stop<br />
+certbot-auto renew<br />
 service nginx start
