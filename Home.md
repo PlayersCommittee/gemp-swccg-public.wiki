@@ -11,3 +11,10 @@ Welcome to the gemp-swccg development!
 * [Creating A New Set In GEMP](https://github.com/PlayersCommittee/gemp-swccg/wiki/Creating-a-New-Set-in-GEMP)
 * [[Common Coding Mistakes and Gotchas]]
 * [GIT Cheatsheet](https://github.com/PlayersCommittee/gemp-swccg/wiki/GIT-Cheatsheet)
+
+SSL Cert renewal:
+-Log into the production server via SSH
+-run this:
+service nginx stop
+certbot-auto renew
+service nginx start
