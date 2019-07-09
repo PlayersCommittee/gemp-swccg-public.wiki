@@ -18,4 +18,4 @@
 
 ### Working with cards without images
 * Oftentimes work on cards will start before the card images are available. Setting the testing text in the card's constructor will differentiate these cards, instead of showing as a blank image:
-** setTestingText("Ree-Yees");
+`setTestingText("Ree-Yees");`
