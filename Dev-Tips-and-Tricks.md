@@ -16,3 +16,6 @@
 * In your default decks, don't have any interrupts. Otherwise, you'll be prompted to play them EVERY phase, which makes setting up tests extremely tedious.
 * In your default decks, play a lot of things like Rebel Troopers and Y-wings so you can quickly set up an environment without burning much force.
 
+### Working with cards without images
+* Oftentimes work on cards will start before the card images are available. Setting the testing text will differentiate these cards, instead of showing as a blank image:
+** setTestingText("Ree-Yees");
