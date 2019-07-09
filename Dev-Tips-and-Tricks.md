@@ -17,5 +17,5 @@
 * In your default decks, play a lot of things like Rebel Troopers and Y-wings so you can quickly set up an environment without burning much force.
 
 ### Working with cards without images
-* Oftentimes work on cards will start before the card images are available. Setting the testing text will differentiate these cards, instead of showing as a blank image:
+* Oftentimes work on cards will start before the card images are available. Setting the testing text in the card's constructor will differentiate these cards, instead of showing as a blank image:
 ** setTestingText("Ree-Yees");
