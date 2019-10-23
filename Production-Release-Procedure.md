@@ -40,6 +40,7 @@ You can exit the mysql console by typing `exit` and hitting enter.
 This is currently a fairly manual process. We are working on making this less painful and error prone.
 
 1. `git pull` on the holotable repo (https://github.com/swccgpc/holotable).
+2. In the `Images-HT/starwars/` direcotry, add/replace the new/changed images in the set paths under the `\large` path.
 
 # Performing a GEMP Release
 
