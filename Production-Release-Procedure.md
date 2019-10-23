@@ -37,7 +37,9 @@ You can exit the mysql console by typing `exit` and hitting enter.
 
 # Updating Images on Production
 
-1. Todo
+This is currently a fairly manual process. We are working on making this less painful and error prone.
+
+1. `git pull` on the holotable repo (https://github.com/swccgpc/holotable).
 
 # Performing a GEMP Release
 
