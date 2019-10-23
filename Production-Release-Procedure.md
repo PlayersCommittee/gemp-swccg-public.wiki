@@ -35,6 +35,10 @@ UPDATE player SET type = CONCAT('a', type) WHERE name = 'USERNAME';
 
 You can exit the mysql console by typing `exit` and hitting enter.
 
+# Updating Images on Production
+
+1. Todo
+
 # Performing a GEMP Release
 
 1. Make sure your local code is completely up to date from the upstream `master` branch and you do not have any local changes.
@@ -61,15 +65,18 @@ scp gemp-swccg-async/target/web.* gemp:~/currentWebJar/
 ```
 sudo unzip -o currentWebJar/web.zip -d /env/gemp-swccg/web/
 ```
-11. Move to the "currentWebJar" folder
+
+11. Follow procedure above for "Updating Images on Production"
+
+12. Move to the "currentWebJar" folder
 ```
 cd currentWebJar
 ```
-12. Launch the java server process with the following command:
+13. Launch the java server process with the following command:
 ```
 sudo java -Xmx4g -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 -Dlog4j.debug -Dlog4j.configuration=test-log4j.xml -cp web.jar com.gempukku.swccgo.async.SwccgoAsyncServer >>gemp-swccg_output.txt 2>&1 &
 ```
-13. If everything looks good, put the server in "Startup" mode via the GEMP admin page (gemp-swccg/admin.html) to allow games to be started.
+14. If everything looks good, put the server in "Startup" mode via the GEMP admin page (gemp-swccg/admin.html) to allow games to be started.
 
-14. Update the ChangeLog on the forums to include all of the changes since the last release. Link is below:
+15. Update the ChangeLog on the forums to include all of the changes since the last release. Link is below:
 https://www.starwarsccg.org/forums/viewtopic.php?f=964&t=70203&p=1209885#p1209885
