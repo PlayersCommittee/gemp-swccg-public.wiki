@@ -41,6 +41,7 @@ This is currently a fairly manual process. We are working on making this less pa
 
 1. `git pull` on the holotable repo (https://github.com/swccgpc/holotable).
 2. In the `Images-HT/starwars/` directory, add/replace the new/changed images in the set paths under the `/large` subpath.
+3. On the GEMP production server, update images in the env/images directory with the large images from Holotable, for any new or updated images.
 
 # Performing a GEMP Release
 
