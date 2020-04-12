@@ -2,8 +2,10 @@
 
 Releasing code on the production GEMP server requires SSH access. Provided you have the server private key file for ec2 (e.g. `gemp-swccg.pem`), you can log in via SSH with the following username/host:
 
-* HostName: `18.188.192.144`
+* HostName: `3.12.203.187`
 * User: `ec2-user`
+
+**NOTE: IP address has changed recently - check your config file.**
 
 You may want to create a custom config entry in your `~/.ssh/config`. For example, if you have the private key in your `~/.ssh` directory, add the following to that file:
 ```
