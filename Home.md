@@ -11,7 +11,7 @@ Welcome to the gemp-swccg development!
 * [Creating A New Set In GEMP](https://github.com/PlayersCommittee/gemp-swccg/wiki/Creating-a-New-Set-in-GEMP)
 * [[Common Coding Mistakes and Gotchas]]
 * [GIT Cheatsheet](https://github.com/PlayersCommittee/gemp-swccg/wiki/GIT-Cheatsheet)
-* [[Connecting to the Database Using MySQL Workbench]] (https://github.com/PlayersCommittee/gemp-swccg/wiki/Connecting-to-the-Database-Using-MySQL-Workbench)
+* [[Connecting to the Database Using MySQL Workbench]]
 
 SSL Cert renewal:<br />
 -Log into the production server via SSH<br />
