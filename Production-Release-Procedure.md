@@ -83,7 +83,7 @@ cd currentWebJar
 sudo java -Xmx15g -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 -Dlog4j.debug -Dlog4j.configuration=test-log4j.xml -cp web.jar com.gempukku.swccgo.async.SwccgoAsyncServer >>gemp-swccg_output.txt 2>&1 &
 ```
 **Update - we're on a 16GB server for the 2020 MPC so the Xmx is at 15g, set it back to 4g once it's back to normal**
-```
+
 14. If everything looks good, put the server in "Startup" mode via the GEMP admin page (gemp-swccg/admin.html) to allow games to be started.
 
 15. Update the ChangeLog on the forums to include all of the changes since the last release. Link is below:
