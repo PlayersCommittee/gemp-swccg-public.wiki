@@ -80,7 +80,7 @@ cd currentWebJar
 ```
 13. Launch the java server process with the following command (run-gemp.sh does the same thing, so use run-gemp.sh):
 ```
-sudo java -Xmx4g -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 -Dlog4j.debug -Dlog4j.configuration=test-log4j.xml -cp web.jar com.gempukku.swccgo.async.SwccgoAsyncServer >>gemp-swccg_output.txt 2>&1 &
+sudo java -Xmx4g -Dgemp-swccg.override=<file> -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 -Dlog4j.debug -Dlog4j.configuration=test-log4j.xml -cp web.jar com.gempukku.swccgo.async.SwccgoAsyncServer >>gemp-swccg_output.txt 2>&1 &
 ```
 
 14. If everything looks good, put the server in "Startup" mode via the GEMP admin page (gemp-swccg/admin.html) to allow games to be started.
