@@ -4,8 +4,8 @@ Install `git` for source code management: https://git-scm.com/downloads
 
 Configure your name and email in `git`. Run the following commands in the shell or gitbash (replacing with your name):
 ```
-$ git config --global user.name "Andrew Bender"
-$ git config --global user.email "andrew@bender.io"
+$ git config --global user.name "<name>"
+$ git config --global user.email "<email>"
 ```
 
 ## Forking and cloning
