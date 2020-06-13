@@ -2,7 +2,7 @@
 
 ### Playtest Game Mode
 * If you start a new game in "Playtest" mode, the game will have extra options enabled. Specifically, during your activate phase, you have the ability to take any number of cards from your deck into hand from your draw deck!  This makes setup way easier.
-* The "test1", "test2", and "test3" accounts all have a special flag which allows you to play "Playtest" games. When y
+* The "test1", "test2", and "test3" accounts all have a special flag which allows you to play "Playtest" games.
 
 ### Testing Out Code
 * When testing out your code, use the "Revert" functionality as much as you can to test out different combinations and different responses to cards. It'll save you having to re-set-up your game over and over again.
