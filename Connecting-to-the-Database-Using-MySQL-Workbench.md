@@ -11,8 +11,8 @@ Steps:
 *  SSH Password: vagrant
 *  MySQL Hostname: 127.0.0.1
 *  MySQL Server Port: 3306
-*  Username: gemp-lotr
-*  Password: gemp-lotr
+*  Username: gemp
+*  Password: gemp
 *  Default Schema: gemp-swccg
 
 
