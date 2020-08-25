@@ -13,4 +13,4 @@ To accept code from the `public` repo:
 
 **# Updating the Public Repo from the private one**
 
-TBD
+TBD -- We probably only want to do this for specific branches at the right times (e.g. no Playtesting cards go public).
