@@ -12,6 +12,7 @@ Welcome to the gemp-swccg development!
 * [[Common Coding Mistakes and Gotchas]]
 * [GIT Cheatsheet](https://github.com/PlayersCommittee/gemp-swccg/wiki/GIT-Cheatsheet)
 * [[Connecting to the Database Using MySQL Workbench]]
+* [[Public-Private Repo Workflow]]
 
 SSL Cert renewal:<br />
 -Log into the production server via SSH<br />
